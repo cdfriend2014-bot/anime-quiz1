@@ -1,0 +1,57 @@
+
+/* Fondo de la página */
+body {
+    background-color: #ffe6e9;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Caja principal */
+.contenedor {
+    background-color: #fffbea;
+    width: 350px;
+    margin: 50px auto;
+    padding: 25px;
+    border: 4px solid #a8d5ba;
+    border-radius: 15px;
+}
+
+/* Titulo */
+h1 {
+    color: #ed6b91;
+    font-size: 35px;
+}
+
+/* Pregunta */
+h2 {
+    color: #333333;
+    font-size: 20px;
+}
+
+/* Espacio para responder */
+input {
+    width: 90%;
+    padding: 12px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+/* Boton */
+button {
+    background-color: #ffd84d;
+    padding: 15px;
+    width: 100%;
+    border: 3px solid black;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Resultado */
+#resultado {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
